@@ -1,0 +1,207 @@
+{
+  "audit_scope": "PC-1587 primary-source PDF and prior-submission dynamic audit",
+  "pdf_cache_used": "external_env_PC1587_PDF_CACHE",
+  "summary": {
+    "n_checked_by_calculation": 10,
+    "n_flagged": 4,
+    "n_manual_reading_only": 12
+  },
+  "checked_by_calculation": [
+    {
+      "id": "AUD-01",
+      "source": "#11262 \u00a76 (Bo Chen, Dec 2026)",
+      "claim": "Sharpness flux Q_E = n!(2pi)^n vol(B^n) gives 4pi (n=1), 8pi^3 (n=2), 64pi^4 (n=3)",
+      "computed": {
+        "n1": "12.56637061435917",
+        "n2": "248.0502134423986",
+        "n3": "6234.181826176156"
+      },
+      "max_abs_err": 0.0,
+      "flag": false,
+      "note": "Exact match in all three checked dimensions."
+    },
+    {
+      "id": "AUD-02",
+      "source": "#11262 \u00a76 (Bo Chen, Dec 2026)",
+      "claim": "For k=1, (1/2) int_E |a| Om = 2 int_0^{2pi} sqrt(1 + cos^2 y) dy = 8 sqrt(2) E(1/2) > 4pi",
+      "computed": "15.2807911561108481",
+      "reference_exact": "15.2807911561108481",
+      "ratio_over_4pi": 1.2160067234249798,
+      "max_abs_err": 1.6867516709168837e-80,
+      "flag": false,
+      "note": "Instantaneous bound exceeds exact q_E = 4pi by factor 1.216007."
+    },
+    {
+      "id": "AUD-03",
+      "source": "#11262 Theorem 1 vs this work Theorem 1b",
+      "claim": "Is Q_E or V_E/((n+1) du_0) tight across general global Scott b^m-contact forms?",
+      "computed_11262_lb": 12.566370614359172,
+      "computed_TV_half": 76.11761297660023,
+      "ratio_TV_over_11262_lb": 6.057247180790862,
+      "flag": true,
+      "note": "FLAGGED: At delta=0.002 on S^1 x T^2, (1/2)||sigma_E||_TV exceeds max(Q_E, V_E/4) by 6.0572x (diverges as delta^-1/2 -> inf)."
+    },
+    {
+      "id": "AUD-04",
+      "source": "#11262 Theorem 1 & our Theorem 1c (5D)",
+      "claim": "Does (1/2)||sigma_E||_TV equal q_E in dimension 5 (n=2)?",
+      "computed_TV_half": 248.05021344239856,
+      "computed_q_E": 290.525507402494,
+      "ratio_qE_over_TV_half": 1.1712366757142858,
+      "flag": true,
+      "note": "FLAGGED: On S^1 x T^2 x S^2 (k=4, sig=0.1), q_E = (1/2) int |a_bar| Om exceeds (1/2)||sigma_E||_TV by 1.1712x (sign-changing a_bar on fixed u0 levels)."
+    },
+    {
+      "id": "AUD-05",
+      "source": "#11262 \u00a78 (Bo Chen, Dec 2026)",
+      "claim": "Normal holonomy multiplier around phi-circle is exp(2pi / (m-1)) (m >= 2)",
+      "computed": {
+        "2": 535.4916555247647,
+        "3": 23.14069263277927,
+        "4": 8.120527396669777
+      },
+      "max_abs_err": 0.0,
+      "flag": false,
+      "note": "Exact match; strictly decreasing toward 1 as m grows, always > 1."
+    },
+    {
+      "id": "AUD-06",
+      "source": "#11262 \u00a78 line 572 vs this work Theorem 4",
+      "claim": "Dimension-3 aperiodic local-b^m example connectedness of Z",
+      "computed_11262_Z_components": 2,
+      "computed_ours_Z_components": 1,
+      "flag": true,
+      "note": "FLAGGED (improved): #11262 \u00a78 gives 2 critical tori in dim 3; Theorem 4 achieves 1 connected critical torus Z={z=0} for all even m >= 2."
+    },
+    {
+      "id": "AUD-07",
+      "source": "#11262 \u00a77 Proposition vs this work Theorem 2",
+      "claim": "When [omega_1] = 0 and b_1(E) > 0, Gamma_E != empty is forced for all m <= 2n+1",
+      "computed_forced_m_le": {
+        "n1_dim3": 3,
+        "n2_dim5": 5
+      },
+      "m4_conn_Z_cup_nonzero": true,
+      "flag": true,
+      "note": "FLAGGED (extended): #11262 required H^1(E;R)=0; Theorem 2 only needs [omega_1]=0 for m <= 2n+1 (m=1,2,3 in dim 3; m=1..5 in dim 5), sharp at m=4 in dim 3."
+    },
+    {
+      "id": "AUD-08",
+      "source": "arXiv:2010.00564v2 Example 1.2",
+      "claim": "b-ABC flow z(t) = 2 acot(exp(c - H t)) solves z_dot = H sin z (with sign H = +X_z/sin z)",
+      "computed_lhs": "1.11850665489637485",
+      "computed_rhs": "1.11850665489637485",
+      "max_abs_err": 0.0,
+      "flag": false,
+      "note": "Exact match for z_dot = H sin z; note paper L86 writes H = -X_z (convention with d_t exp(-H t))."
+    },
+    {
+      "id": "AUD-09",
+      "source": "#7258 (Yue Ma, upheld challenge, Dec 2026)",
+      "claim": "alpha = dy + cot(z)(dx + sqrt(2) dy) satisfies (alpha ^ d alpha)(e1,e2,e3) = -1",
+      "computed_vol": -1,
+      "flag": false,
+      "note": "Exact reproduction of upheld E-contact counterexample; excluded from problem scope."
+    },
+    {
+      "id": "AUD-10",
+      "source": "arXiv:2508.20241v1 Def 1.1-1.2 & Prop 1.4",
+      "claim": "b^{k+1}-type hypersurface algebroid has det(rho) vanishing to order m = k+1; k=3 corresponds to m=4",
+      "computed_m_for_k3": 4,
+      "pdf_text_available": true,
+      "pdf_hits": {
+        "Definition 1.1": true,
+        "Definition 1.2": true,
+        "Proposition 1.4": true
+      },
+      "flag": false,
+      "note": "Matches Bischoff-del Pino-Witte Footnote 1 shift convention (m=k+1)."
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "source": "arXiv:2310.19918v2 (Adv. Math. 458, 2024, 109998)",
+      "ref": "Thm 4.3, Def 6.1, Conj 6.2",
+      "png_inspected": true,
+      "summary": "Poses generalized Weinstein conjecture for quasi-closed orbits; constructs (S^3, S^2) counterexample to strict singular Weinstein conjecture."
+    },
+    {
+      "id": "MAN-02",
+      "source": "arXiv:2005.09568",
+      "ref": "Ex 2.4, Conj 9.6",
+      "png_inspected": true,
+      "summary": "Original singular Weinstein conjecture posed for compact b^m-contact manifolds (point-to-point singular periodic orbits)."
+    },
+    {
+      "id": "MAN-03",
+      "source": "arXiv:2010.00564v2",
+      "ref": "Def 1.4, Thm 1.6, Rem 4.16",
+      "png_inspected": true,
+      "summary": "3D asymptotically symmetric b-Beltrami generalized singular periodic orbits (intersection condition only)."
+    },
+    {
+      "id": "MAN-04",
+      "source": "arXiv:2303.17690v2",
+      "ref": "Thm 3.1, Thm 4.1",
+      "png_inspected": true,
+      "summary": "Generic b-contact forms have >=2N or infinitely many one-way/two-way escape orbits."
+    },
+    {
+      "id": "MAN-05",
+      "source": "arXiv:2207.12055v5",
+      "ref": "Sec 1 (existence/classification)",
+      "png_inspected": false,
+      "summary": "3D b-contact h-principle and classification on (S^3, S^2) and (S^3, T^2)."
+    },
+    {
+      "id": "MAN-06",
+      "source": "arXiv:2211.14891",
+      "ref": "Sec 5.1, 5.6, 6.1",
+      "png_inspected": false,
+      "summary": "Regularisation of Lie algebroids, contact algebroids, dividing sets, overtwisted b^k-contact Weinstein conjecture."
+    },
+    {
+      "id": "MAN-07",
+      "source": "arXiv:1304.3821",
+      "ref": "Sec 2",
+      "png_inspected": false,
+      "summary": "Scott's defining-jet convention for b^m-tangent bundles (m >= 2)."
+    },
+    {
+      "id": "MAN-08",
+      "source": "arXiv:1802.02959",
+      "ref": "Def 1",
+      "png_inspected": false,
+      "summary": "Miranda-Scott E-manifolds (locally free involutive tangent modules)."
+    },
+    {
+      "id": "MAN-09",
+      "source": "arXiv:2311.03940",
+      "ref": "Holonomy classification",
+      "png_inspected": false,
+      "summary": "Francis's singular foliations tangent to a hypersurface and normal holonomy."
+    },
+    {
+      "id": "MAN-10",
+      "source": "arXiv:2508.20241",
+      "ref": "Def 1.1-1.2, Prop 1.4, Prop 6.17, Sec 10",
+      "png_inspected": true,
+      "summary": "Hypersurface algebroids of b^{k+1}-type, local splitting, variety of foliation jets."
+    },
+    {
+      "id": "MAN-11",
+      "source": "#11262 (Bo Chen, Dec 2026)",
+      "ref": "Thm 1-4, Sec 7-8",
+      "png_inspected": false,
+      "summary": "Accepted Grade-B partial result: global Scott b^m endpoint flux law, dim-3 exact law, corank-1 dividing-set crossing law, H^1=0 proposition, n>=2 m>=2 connected-Z counterexample."
+    },
+    {
+      "id": "MAN-12",
+      "source": "#7258 (Yue Ma, Dec 2026)",
+      "ref": "Upheld challenge",
+      "png_inspected": false,
+      "summary": "E-contact T^3 irrational linear flow counterexample; restricts PC-1587 to smooth and b^m-contact forms; unrefereed recurrence sketch."
+    }
+  ]
+}

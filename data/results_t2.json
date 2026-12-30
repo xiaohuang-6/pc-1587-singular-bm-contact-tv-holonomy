@@ -1,0 +1,117 @@
+{
+  "theorem": "Theorem 2 \u2014 Universal Order m_min(n) = 2n + 2 Holonomy-Jet Threshold for Empty Dividing Set",
+  "credits": "Extends #11262 \u00a77 (H^1=0 Proposition) and uses Bischoff-del Pino-Witte (arXiv:2508.20241, Def 1.1-1.2, Prop 1.4)",
+  "dim3_collar_checks": {
+    "m=1_note": "horizontal lift shift kills O(x) term; Lambda0 = 0, exact Scott b-case",
+    "m=2_dim3_identity_residual": "0",
+    "m=2_lam0_exact_when_w1_zero": true,
+    "m=3_dim3_identity_residual": "0",
+    "m=3_lam0_exact_when_w1_zero": true,
+    "m=4_dim3_identity_residual": "0",
+    "m=4_lam0_exact_when_w1_zero": false,
+    "m=4_dE_Lambda0_residual": "0",
+    "m=5_dE_Lambda0_residual": "0",
+    "m=5_cup_coeff_24": 2
+  },
+  "dim5_and_general_n_threshold": {
+    "dim5_m4_identity_residual": "0",
+    "dim5_pf_wedge_a_b_zero": "0",
+    "dim5_pf_m5_zero": "0",
+    "dim5_m6_Pf_3e2e5_plus_e3e4": "3",
+    "general_threshold_m_min_formula": "m_min(n) = 2n + 2",
+    "general_threshold_table": [
+      {
+        "n": 1,
+        "dim": 3,
+        "m_min": 4,
+        "forced_nonempty_m_le": 3
+      },
+      {
+        "n": 2,
+        "dim": 5,
+        "m_min": 6,
+        "forced_nonempty_m_le": 5
+      },
+      {
+        "n": 3,
+        "dim": 7,
+        "m_min": 8,
+        "forced_nonempty_m_le": 7
+      },
+      {
+        "n": 4,
+        "dim": 9,
+        "m_min": 10,
+        "forced_nonempty_m_le": 9
+      }
+    ]
+  },
+  "m4_sharpness_2component_Z": {
+    "name": "T^3 with Z = {z=0} U {z=pi}, m=4, alpha = xi + 2 dy",
+    "vol_in_singular_frame": -1,
+    "alpha_Reeb": 1,
+    "z_dot": 0,
+    "R_y": "sin(z)**2",
+    "R_phi": "-sin(2*z)",
+    "r0": "cos(2*z)",
+    "r1": "sin(z)**2",
+    "r2": "-sin(2*z)",
+    "bracket_coeffs": {
+      "b01": "-sin(2*z)",
+      "b02": "-sin(z)**2",
+      "b12": "cos(2*z)"
+    },
+    "critical_limits": {
+      "0": {
+        "b01": "0",
+        "b02": "0",
+        "b12": "1",
+        "a_over_g_ord2": "1",
+        "b_over_g_ord3": "1",
+        "g_over_ord4": "1"
+      },
+      "pi": {
+        "b01": "0",
+        "b02": "0",
+        "b12": "1",
+        "a_over_g_ord2": "1",
+        "b_over_g_ord3": "1",
+        "g_over_ord4": "1"
+      }
+    },
+    "cup_density_eta2_eta3_at_z0": "1",
+    "cup_integral_T2": "39.478417604357434475",
+    "dividing_set_empty": true,
+    "linear_holonomy_zero": true
+  },
+  "m4_sharpness_connected_Z": {
+    "name": "T^3 with connected Z = {z=0}, m=4, alpha = xi + 2 dy",
+    "vol_in_singular_frame": -1,
+    "alpha_Reeb": 1,
+    "z_dot": 0,
+    "R_y": "1/2 - cos(z)/2",
+    "R_phi": "-sin(z)/2",
+    "r0": "cos(z)",
+    "r1": "1/2 - cos(z)/2",
+    "r2": "-sin(z)/2",
+    "bracket_coeffs": {
+      "b01": "-sin(z)/2",
+      "b02": "(-(cos(z) - 1)**2*sin(z)**2/4 + (cos(z) - cos(2*z))*sin(z/2)**4/2)/sin(z/2)**4",
+      "b12": "(-8*cos(z)**2 + 7*cos(z) + cos(3*z))/(16*sin(z/2)**4)"
+    },
+    "critical_limits": {
+      "0": {
+        "b01": "0",
+        "b02": "0",
+        "b12": "1",
+        "a_over_g_ord2": "1/4",
+        "b_over_g_ord3": "1/4",
+        "g_over_ord4": "1/16"
+      }
+    },
+    "cup_density_eta2_eta3_at_z0": "1/16",
+    "cup_integral_T2": "2.4674011002723396547",
+    "dividing_set_empty": true,
+    "linear_holonomy_zero": true
+  }
+}

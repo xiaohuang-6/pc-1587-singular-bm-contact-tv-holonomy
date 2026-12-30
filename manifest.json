@@ -1,0 +1,25 @@
+{
+  "file_count": 19,
+  "files": {
+    "LICENSE": "b054af5deadfe1a48629a98ce604c56972f188ce00f737b804f4d1fcc1f2c1d8",
+    "README.md": "e1af2dc7760c1858fd67dc66c6644b4c7aed78d90dc664b80ad30f52763e02a2",
+    "cpp/crosscheck.cpp": "04cddee774bdf86577fbfe645c777e367a612adf135496eae827869657ab0bec",
+    "data/audit_report.json": "ddd683b07a304b825133925d39572dc51b64680a6b8303179f9523fab1cec1ee",
+    "data/results_t1.json": "51a267deb9e1b15700b42bbd761799cff28aec4fe68e8fde88315a6d36dfe32f",
+    "data/results_t2.json": "8c70c2c9246658e8c4a8b0b363136b8bf76a716c5701ba7def05504b42de9733",
+    "data/results_t3.json": "71ef1db6966e32ebeec3820c6e782e2b35dda9e5eac007de9cd9c318c6d41de2",
+    "data/results_t4.json": "c111bdbb4b9b727da81ec0e88fa9386c3e292a2a3e44f3aae0368bef4b85b7ae",
+    "log.md": "502eccd2eda4b9d4720caccf8e457f18c9871224d11709aa6d467bacd7784ee5",
+    "proof.md": "89e563b447b6a95a48246eb9f100fc477422b6bee4aa56476018f6c385cd7be3",
+    "scripts/audit_literature.py": "dd2497a096543b9eed50a7a63c9aa41257adcd69cfff8015f15235f85d153d66",
+    "scripts/make_manifest.py": "ae9d7f2ee316a39e46b8b2c42258e938d7eea42fdaf24e4f18468e42ad0221bf",
+    "scripts/prove_theorem_1.py": "6857b253d192b42c5d0c42935154fb435b92e3aa0367009d79cb644cb62fe6b7",
+    "scripts/prove_theorem_2.py": "7acb7d8339f7829d769ba97aa55a6e9a3e3ab142f91edeb551ffafb42e41b4b9",
+    "scripts/prove_theorem_3.py": "41c81441d882cb1cfe42d15e1ce5f8c7f869414a59a458858dc456a8733d296c",
+    "scripts/prove_theorem_4.py": "f0211a7e2fc561520a1e243ec62a85e42949c7f75401efd20456f9f4314ab89b",
+    "tests/test_tamper.py": "353c667a1062a8c5ce64d437c4db7fd696a7078c171d739b2b88acbb2615b82c",
+    "trace/events.jsonl": "175bbf9746f6f4c9307ca78cc4e77e78cafe87b0ac7c75dc3663c080c93c0969",
+    "verify.sh": "2725b67b317469032fded37dbc7ffab62d769252e77883a3f347a8ee40e444df"
+  },
+  "schema": "pc-manifest/1"
+}

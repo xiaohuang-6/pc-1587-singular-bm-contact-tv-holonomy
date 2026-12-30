@@ -1,0 +1,95 @@
+{
+  "theorem": "Theorem 4 \u2014 Dimension-3 Connected Single-Component Critical Torus Counterexample (all even m >= 2)",
+  "credits": "Closes the dimension-3 connectedness remark in #11262 \u00a78 (two critical tori on T^3); contrasts #7258 (E-contact, rank-1 anchor on Z)",
+  "general_symbolic_checks": {
+    "c13_minus_expected": "0",
+    "c12_minus_lam_expected": "0",
+    "vol_minus_expected": "0",
+    "alpha_on_frame_e2_e1_e3": [
+      1,
+      1,
+      0
+    ],
+    "alpha_Reeb": 1,
+    "i_R_dalpha": [
+      0,
+      0,
+      0
+    ],
+    "R_in_algebroid": true,
+    "Z_components": 1,
+    "Z_topology": "T^2 = {z = 0}",
+    "M_topology": "T^3 (closed, connected, orientable)",
+    "dividing_set_empty": true,
+    "anchor_corank_on_Z": 1,
+    "holonomy_phi_exact": "exp(2*pi)",
+    "holonomy_y_exact": "exp(2*pi*sqrt(2))"
+  },
+  "even_m_table": [
+    {
+      "m": 2,
+      "periodic_2pi": true,
+      "vanishing_order_at_0": 2,
+      "g_over_zm_at_0": "1/4",
+      "vol_min_at_pi": 1,
+      "vol_max_at_0": 1,
+      "local_bm_unit_at_0": "exp(1*f)/4",
+      "holonomy_phi": "535.4916555247647365",
+      "holonomy_y": "7228.3485758470441711"
+    },
+    {
+      "m": 4,
+      "periodic_2pi": true,
+      "vanishing_order_at_0": 4,
+      "g_over_zm_at_0": "1/16",
+      "vol_min_at_pi": 1,
+      "vol_max_at_0": 3,
+      "local_bm_unit_at_0": "exp(3*f)/16",
+      "holonomy_phi": "535.4916555247647365",
+      "holonomy_y": "7228.3485758470441711"
+    },
+    {
+      "m": 6,
+      "periodic_2pi": true,
+      "vanishing_order_at_0": 6,
+      "g_over_zm_at_0": "1/64",
+      "vol_min_at_pi": 1,
+      "vol_max_at_0": 5,
+      "local_bm_unit_at_0": "exp(5*f)/64",
+      "holonomy_phi": "535.4916555247647365",
+      "holonomy_y": "7228.3485758470441711"
+    },
+    {
+      "m": 8,
+      "periodic_2pi": true,
+      "vanishing_order_at_0": 8,
+      "g_over_zm_at_0": "1/256",
+      "vol_min_at_pi": 1,
+      "vol_max_at_0": 7,
+      "local_bm_unit_at_0": "exp(7*f)/256",
+      "holonomy_phi": "535.4916555247647365",
+      "holonomy_y": "7228.3485758470441711"
+    },
+    {
+      "m": 10,
+      "periodic_2pi": true,
+      "vanishing_order_at_0": 10,
+      "g_over_zm_at_0": "1/1024",
+      "vol_min_at_pi": 1,
+      "vol_max_at_0": 9,
+      "local_bm_unit_at_0": "exp(9*f)/1024",
+      "holonomy_phi": "535.4916555247647365",
+      "holonomy_y": "7228.3485758470441711"
+    }
+  ],
+  "diophantine_sqrt2_check": {
+    "range_q": "1..1000",
+    "best_pq": [
+      -1,
+      1
+    ],
+    "min_abs_p_plus_qsqrt2_times_denom": "1.0",
+    "analytic_lower_bound": 1.0
+  },
+  "comparison_7258_E_contact_vol": -1
+}

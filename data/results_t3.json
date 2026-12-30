@@ -1,0 +1,89 @@
+{
+  "theorem": "Theorem 3 \u2014 Lichnerowicz-Novikov Cohomological Obstruction & Center-Trapping Theorem",
+  "credits": "Extends #11262 \u00a77; uses Bischoff-del Pino-Witte (arXiv:2508.20241)",
+  "lichnerowicz_dim3": {
+    "m=2": {
+      "lichnerowicz_residual": "0",
+      "i_Y_nuE_dy1_residual": "0",
+      "i_Y_nuE_dy2_residual": "0",
+      "div_nuE_Y_residual": "0"
+    },
+    "m=3": {
+      "lichnerowicz_residual": "0",
+      "i_Y_nuE_dy1_residual": "0",
+      "i_Y_nuE_dy2_residual": "0",
+      "div_nuE_Y_residual": "0"
+    },
+    "m=4": {
+      "lichnerowicz_residual": "0",
+      "i_Y_nuE_dy1_residual": "0",
+      "i_Y_nuE_dy2_residual": "0",
+      "div_nuE_Y_residual": "0"
+    },
+    "m=5": {
+      "lichnerowicz_residual": "0",
+      "i_Y_nuE_dy1_residual": "0",
+      "i_Y_nuE_dy2_residual": "0",
+      "div_nuE_Y_residual": "0"
+    }
+  },
+  "lichnerowicz_dim5": {
+    "m=2": {
+      "norm": "Om'_0 / h0^3 = Om_0 / (tg * h0^3)",
+      "residual": "0"
+    },
+    "m=3": {
+      "norm": "Om'_0 / h0^3 = Om_0 / (tg * h0^3)",
+      "residual": "0"
+    },
+    "m=4": {
+      "norm": "Om'_0 / h0^3 = Om_0 / (tg * h0^3)",
+      "residual": "0"
+    },
+    "wg_wedge_wg_zero_residual": "0"
+  },
+  "center_trapping_concrete_ode": {
+    "Omega_w_at_0": 1,
+    "A_r_expr": "2*(w**3*y1**3*y2*exp(5*y1**2/2 + 5*y2**2/2) - w**2*y1*exp(2*y1**2 + 2*y2**2) - w*y1**2*y2*exp(3*y1**2/2 + 3*y2**2/2) + exp(y1**2 + y2**2))/(w**4*y1**4*exp(5*y1**2/2 + 5*y2**2/2) + 4*w**3*y1**3*y2*exp(2*y1**2 + 2*y2**2) - 2*w**2*y1**3*exp(3*y1**2/2 + 3*y2**2/2) - w**2*y1*y2**2*exp(3*y1**2/2 + 3*y2**2/2) - 2*w**2*y1*exp(3*y1**2/2 + 3*y2**2/2) - 4*w*y1**2*y2*exp(y1**2 + y2**2) + y1**2*exp(y1**2/2 + y2**2/2) + y2**2*exp(y1**2/2 + y2**2/2) + 2*exp(y1**2/2 + y2**2/2))",
+    "B1_r_expr": "2*y2*(w**4*y1**2*exp(2*y1**2 + 2*y2**2) - 2*w**2*y1*exp(y1**2 + y2**2) + 1)*exp(y1**2/2 + y2**2/2)/(w**6*y1**5*exp(7*y1**2/2 + 7*y2**2/2) + 4*w**5*y1**4*y2*exp(3*y1**2 + 3*y2**2) - 3*w**4*y1**4*exp(5*y1**2/2 + 5*y2**2/2) - w**4*y1**2*y2**2*exp(5*y1**2/2 + 5*y2**2/2) - 2*w**4*y1**2*exp(5*y1**2/2 + 5*y2**2/2) - 8*w**3*y1**3*y2*exp(2*y1**2 + 2*y2**2) + 3*w**2*y1**3*exp(3*y1**2/2 + 3*y2**2/2) + 2*w**2*y1*y2**2*exp(3*y1**2/2 + 3*y2**2/2) + 4*w**2*y1*exp(3*y1**2/2 + 3*y2**2/2) + 4*w*y1**2*y2*exp(y1**2 + y2**2) - y1**2*exp(y1**2/2 + y2**2/2) - y2**2*exp(y1**2/2 + y2**2/2) - 2*exp(y1**2/2 + y2**2/2))",
+    "B2_r_expr": "2*y1*(w**4*y1**2*exp(2*y1**2 + 2*y2**2) - 2*w**2*y1*exp(y1**2 + y2**2) + 1)*exp(y1**2/2 + y2**2/2)/(w**4*y1**4*exp(5*y1**2/2 + 5*y2**2/2) + 4*w**3*y1**3*y2*exp(2*y1**2 + 2*y2**2) - 2*w**2*y1**3*exp(3*y1**2/2 + 3*y2**2/2) - w**2*y1*y2**2*exp(3*y1**2/2 + 3*y2**2/2) - 2*w**2*y1*exp(3*y1**2/2 + 3*y2**2/2) - 4*w*y1**2*y2*exp(y1**2 + y2**2) + y1**2*exp(y1**2/2 + y2**2/2) + y2**2*exp(y1**2/2 + y2**2/2) + 2*exp(y1**2/2 + y2**2/2))",
+    "Ru_over_w2_at_w0": "2*y1**2*y2*exp(y1**2/2 + y2**2/2)/(y1**2 + y2**2 + 2)",
+    "max_Ru_over_w2_on_box": 0.04459412818085269,
+    "min_Ar_on_box": 1.0,
+    "analytic_drift_bound_w0_002": 0.0008918825636170538,
+    "rk4_T200_dt005": {
+      "s_end": 250.03952722602867,
+      "w_end": 0.003999367664361436,
+      "s_over_t": 1.250197636130073,
+      "y1_end": 0.05349949586180968,
+      "y2_end": 0.19270588797532287,
+      "max_r2": 0.03999999201150116,
+      "max_abs_du_w": 2.0455984728329213e-06,
+      "min_Ar": 1.0001406100903034,
+      "u_w_end": 0.9801997734246174
+    },
+    "rk4_T200_dt0025": {
+      "s_end": 250.03952725475995,
+      "w_end": 0.003999367663901881,
+      "s_over_t": 1.2501976362736227,
+      "y1_end": 0.0534981693025871,
+      "y2_end": 0.19270633367638976,
+      "max_r2": 0.039999998001267766,
+      "max_abs_du_w": 2.045364598468602e-06,
+      "min_Ar": 1.0001405182703087,
+      "u_w_end": 0.9801997588000865
+    },
+    "rk4_conv_s_diff": 2.8731278689519968e-08,
+    "rk4_T2000_dt01": {
+      "s_end": 2050.3946968484065,
+      "w_end": 0.00048771097659249056,
+      "s_over_t": 1.0251973484245742,
+      "y1_end": 0.1812599280551498,
+      "y2_end": 0.08445577070125855,
+      "max_r2": 0.03999996776000992,
+      "max_abs_du_w": 5.911241533373968e-06,
+      "min_Ar": 1.000140609973593,
+      "u_w_end": 0.9802045845482886
+    }
+  }
+}
